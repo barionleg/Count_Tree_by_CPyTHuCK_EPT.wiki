@@ -1,4 +1,4 @@
-* https://github.com/barionleg/kepler.gl
+* https://github.com/barionleg/kepler.gl/wiki
 
 barionleg kepler.gl
 
