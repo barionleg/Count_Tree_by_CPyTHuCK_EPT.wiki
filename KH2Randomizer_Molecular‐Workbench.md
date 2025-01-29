@@ -1,3 +1,5 @@
+### [Welcome to the KH2Randomizer_Molecular‐Workbench via spacekit wiki!](https://github.com/aibolem/spacekit/wiki/KH2Randomizer_Molecular-Workbench)
+
 https://github.com/barionleg/KH2Randomizer/wiki/Molecular-Workbench
 
 http://mw.concord.org/modeler/download.html
