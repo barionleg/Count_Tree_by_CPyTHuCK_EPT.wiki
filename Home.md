@@ -1,7 +1,6 @@
-[Welcome to the *円_©°unt_Trё_©T
-$ДЕРВАЯR_by_$₽¥THu©K_Ё₽T* wiki
-](https://github.com/barionleg/Count_Tree_by_CPyTHuCK_EPT/wiki)
+[Welcome to the *円_©°unt_Trё_©T$ДЕРВАЯR_by_$₽¥THu©K_Ё₽T* wiki](https://github.com/barionleg/Count_Tree_by_CPyTHuCK_EPT/wiki)
 
+count trees from sputnik (satelite)
 
 at top text by mor'DB'ze©°dE
 
